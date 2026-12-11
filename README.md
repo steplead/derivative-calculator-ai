@@ -10,7 +10,7 @@
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
 [![Accuracy](https://img.shields.io/badge/accuracy-100%25-orange.svg)]()
 
-[Live Demo](https://derivativecalculatorai.com) • [Documentation](https://derivativecalculatorai.com/wiki) • [Chrome Extension](https://derivativecalculatorai.com/directory)
+[Live Demo](https://derivativecalculatorai.com) • [Documentation](https://derivativecalculatorai.com/wiki/chain-rule) • [Integral Calculator](https://derivativecalculatorai.com/integral)
 
 </div>
 
